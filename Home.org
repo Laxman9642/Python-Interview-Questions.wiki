@@ -1,12 +1,13 @@
->  /What is  Python ?/
+>  / What is  Python ? /
 
-Python is a popular programming language. It was created by Guido van Rossum, and released in 1991.```
- ```It is used for:```
-  ```* web development (server-side),```
-  ```* software development,```
-  ```* mathematics,```
-  ```* system scripting.```
+Python is a popular programming language. It was created by Guido van Rossum, and released in 1991.
+ It is used for:
+  * web development (server-side),
+  * software development,
+  * mathematics,
+  * system scripting.
 
-> /_ What is Generator ?_/
+> / What is Generator ? /
 
-Generator is function that returns an Iterator that Produce a sequence of values when iterated over.
+Generator is function that returns an Iterator that Produce a sequence of values when iterated over. But we don't want to store all of them in memory at once.
+We can define a generator function using "def" keyword , but instead of the "return" statement we use the "Yield" Statement
